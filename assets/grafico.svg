@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="354" viewBox="0 0 880 354">
+<rect width="880" height="100%" fill="#101014"/>
+<rect x="0" y="0" width="880" height="6" fill="#ff8a3d"/>
+<text x="36" y="42" fill="#f5f2ec" font-family="sans-serif" font-size="24" font-weight="bold">ARA 1058 — Recycling risk by batch</text>
+<text x="36" y="66" fill="#a8a29e" font-family="sans-serif" font-size="14">weighted risk 20.9 · 2700.0 kg · worst: E-waste E5</text>
+<text x="36" y="109" fill="#f5f2ec" font-family="sans-serif" font-size="14">E-waste E5</text>
+<rect x="250" y="92" width="460" height="22" rx="11" fill="#26262e"/>
+<rect x="250" y="92" width="243.3" height="22" rx="11" fill="#ffd166"/>
+<text x="724" y="109" fill="#ffd166" font-family="sans-serif" font-size="15" font-weight="bold">52.9 moderate</text>
+<text x="36" y="153" fill="#f5f2ec" font-family="sans-serif" font-size="14">Food organics O4</text>
+<rect x="250" y="136" width="460" height="22" rx="11" fill="#26262e"/>
+<rect x="250" y="136" width="141.2" height="22" rx="11" fill="#ffd166"/>
+<text x="724" y="153" fill="#ffd166" font-family="sans-serif" font-size="15" font-weight="bold">30.7 moderate</text>
+<text x="36" y="197" fill="#f5f2ec" font-family="sans-serif" font-size="14">Glass cullet G2</text>
+<rect x="250" y="180" width="460" height="22" rx="11" fill="#26262e"/>
+<rect x="250" y="180" width="104.9" height="22" rx="11" fill="#3ddc97"/>
+<text x="724" y="197" fill="#3ddc97" font-family="sans-serif" font-size="15" font-weight="bold">22.8 low</text>
+<text x="36" y="241" fill="#f5f2ec" font-family="sans-serif" font-size="14">Cardboard P3</text>
+<rect x="250" y="224" width="460" height="22" rx="11" fill="#26262e"/>
+<rect x="250" y="224" width="99.4" height="22" rx="11" fill="#3ddc97"/>
+<text x="724" y="241" fill="#3ddc97" font-family="sans-serif" font-size="15" font-weight="bold">21.6 low</text>
+<text x="36" y="285" fill="#f5f2ec" font-family="sans-serif" font-size="14">Scrap metal M6</text>
+<rect x="250" y="268" width="460" height="22" rx="11" fill="#26262e"/>
+<rect x="250" y="268" width="81.9" height="22" rx="11" fill="#3ddc97"/>
+<text x="724" y="285" fill="#3ddc97" font-family="sans-serif" font-size="15" font-weight="bold">17.8 low</text>
+<text x="36" y="329" fill="#f5f2ec" font-family="sans-serif" font-size="14">PET bales A1</text>
+<rect x="250" y="312" width="460" height="22" rx="11" fill="#26262e"/>
+<rect x="250" y="312" width="24.8" height="22" rx="11" fill="#3ddc97"/>
+<text x="724" y="329" fill="#3ddc97" font-family="sans-serif" font-size="15" font-weight="bold">5.4 low</text>
+</svg>
